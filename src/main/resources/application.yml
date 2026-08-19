@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: HN_KS24_CNTT4_IT213_Session06_Bai03
+
+  ai:
+    openai:
+      api-key: ${OPEN_ROUTER_API_KEY}
+      base-url: ${OPEN_ROUTER_BASED_URL:https://openrouter.ai/api/v1}
+      chat:
+        options:
+          model: ${OPEN_ROUTER_MODEL:google/gemini-2.5-flash}
+          temperature: 0.2
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.rikkeipay: INFO
+    org.springframework.ai: DEBUG
